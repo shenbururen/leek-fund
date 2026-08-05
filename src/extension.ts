@@ -13,6 +13,7 @@ import { FundProvider } from './explorer/fundProvider';
 import FundService from './explorer/fundService';
 import { NewsProvider } from './explorer/newsProvider';
 import { StockProvider } from './explorer/stockProvider';
+import { StockDragAndDropController } from './explorer/stockDragAndDropController';
 import StockService from './explorer/stockService';
 import globalState from './globalState';
 import FlashNewsDaemon from './output/flash-news/FlashNewsDaemon';
@@ -91,6 +92,7 @@ export async function activate(context: ExtensionContext) {
 
   stockTreeView = window.createTreeView('leekFundView.stock', {
     treeDataProvider: nodeStockProvider,
+    dragAndDropController: new StockDragAndDropController(nodeStockProvider),
   });
 
   binanceTreeView = window.createTreeView('leekFundView.binance', {

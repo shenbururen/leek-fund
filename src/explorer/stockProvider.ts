@@ -33,6 +33,14 @@ export class StockProvider implements TreeDataProvider<LeekTreeItem> {
     this._onDidChangeTreeData.fire(undefined);
   }
 
+  /**
+   * 同步排序方式（供拖拽排序在 drop 后强制切回 NORMAL，
+   * 否则缓存的 ASC/DESC 会在 refresh 时覆盖自定义顺序）
+   */
+  setOrder(order: SortType): void {
+    this.order = order;
+  }
+
   getChildren(element?: LeekTreeItem | undefined): LeekTreeItem[] | Thenable<LeekTreeItem[]> {
     if (!element) {
       // Root view

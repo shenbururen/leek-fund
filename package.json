@@ -23,7 +23,7 @@
   "publisher": "giscafer",
   "icon": "resources/logo.png",
   "engines": {
-    "vscode": "^1.59.0"
+    "vscode": "^1.80.0"
   },
   "enableProposedAPI": false,
   "categories": [
@@ -879,7 +879,7 @@
     "@types/lodash": "4.17.5",
     "@types/mocha": "^7.0.2",
     "@types/node": "^18.0.0",
-    "@types/vscode": "1.59.0",
+    "@types/vscode": "^1.80.0",
     "@types/ws": "^7.4.0",
     "@typescript-eslint/eslint-plugin": "^2.30.0",
     "@typescript-eslint/parser": "^2.30.0",
